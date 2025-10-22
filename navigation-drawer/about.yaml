@@ -1,0 +1,16 @@
+appId: io.github.quillpad
+
+---
+# verifies some text on the about page
+
+- runFlow: ../subflows/launch-clearstate.yaml
+- tapOn: "Open navigation drawer"
+- assertVisible: "Quillpad"
+- tapOn: "About"
+- assertVisible: "Version"
+- assertVisible: "website"
+- assertVisible: "Developer"
+- assertVisible: "Contribute"
+- assertVisible: "Support"
+- assertVisible: "Send Error Logs"
+- assertVisible: "Libraries"

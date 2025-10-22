@@ -1,0 +1,19 @@
+appId: io.github.quillpad
+
+---
+- runFlow: ../subflows/launch-clearstate.yaml
+- assertVisible: "Your notes will appear here."
+- tapOn:
+    id: "io.github.quillpad:id/fab_create_note"
+- tapOn: "Navigate up"
+- assertVisible: "Empty note discarded"
+- tapOn:
+    id: "io.github.quillpad:id/fab_create_note"
+- assertVisible: "Title"
+- tapOn: "Title"
+- inputText: "My first note"
+- assertVisible: "Take a note!"
+- tapOn: "Take a note!"
+- inputText: "Interesting times ahead!"
+- tapOn: "Navigate up"
+- assertVisible: "My first note"
