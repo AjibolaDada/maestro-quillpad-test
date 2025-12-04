@@ -1,0 +1,18 @@
+appId: io.github.quillpad
+
+---
+- longPressOn: "My first note"
+- tapOn: "Delete"
+- assertVisible: "Moved note to bin"
+- assertVisible: "Your notes will appear here."
+
+# Check if the deleted note is in "Deleted" folder
+- tapOn: "Open navigation drawer"
+- tapOn: Deleted
+- longPressOn: "My first note"
+
+#Deletes note permanently
+
+- tapOn: Delete permanently
+- assertVisible: "Deleted note permanently."
+- assertVisible: Your deleted notes will appear here for 7 days.

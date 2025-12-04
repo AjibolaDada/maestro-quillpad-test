@@ -1,8 +1,0 @@
-appId: io.github.quillpad
-
----
-- runFlow: ../subflows/launch-clearstate.yaml
-- runFlow: ../create-note.yaml
-- LongPress: "My first note"
-- tapOn: "Delete"
-- assertVisible: "Moved note to bin"

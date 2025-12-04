@@ -2,16 +2,8 @@ appId: io.github.quillpad
 
 ---
 - launchApp
-    #ppId: "io.github.quillpad"
     #clearState: true
 
 #verifies the text on the landing page
 
-- assertVisible: "What's New in Quillpad"
-- assertVisible: "Quickly report issues using the new \"Send Logs\" option in the About section."
-- assertVisible: "The app now gives clearer, more specific error messages regarding Nextcloud Sync."
-- assertVisible: "Fixed sync issues with remotely deleted notes and local updates not reflecting on the server."
-- assertVisible: "New translation updates for French, German, and Russian!"
-- assertVisible: "Continue"
-- tapOn: "Continue"
-- assertVisible: "Notes"
+- assertVisible: Your notes will appear here.
